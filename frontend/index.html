@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inside Out Agents</title>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <div class="header-content">
+          <div>
+            <h1>Inside Out Agents</h1>
+            <p class="subtitle">Explore your inner emotional dialogue</p>
+          </div>
+          <button id="restart-btn" class="restart-btn" style="display: none">
+            Start New
+          </button>
+        </div>
+      </header>
+
+      <main id="main-flow">
+        <!-- Initial Input -->
+        <div id="input-section">
+          <div class="prompt-card">
+            <p>
+              Describe a situation or experience you'd like to explore...
+            </p>
+            <textarea
+              id="situation-input"
+              placeholder="e.g., My best friend forgot my birthday and didn't even text me..."
+            ></textarea>
+            <button id="start-btn">Begin Exploration</button>
+          </div>
+        </div>
+
+        <!-- Gathering conversation -->
+        <div id="gathering-section" style="display: none">
+          <div id="gathering-messages"></div>
+          <div class="input-area" id="gathering-input-area">
+            <input
+              type="text"
+              id="gathering-input"
+              placeholder="Your response..."
+            />
+            <button id="gathering-send-btn">Send</button>
+          </div>
+        </div>
+
+        <!-- Emotion roster + dialogue -->
+        <div id="dialogue-section" style="display: none">
+          <div class="section-divider">
+            <span>Inner Dialogue</span>
+          </div>
+          <div id="emotion-roster" class="emotion-roster"></div>
+          <div id="dialogue-messages"></div>
+        </div>
+
+        <!-- Summary -->
+        <div id="summary-section" style="display: none">
+          <div class="section-divider">
+            <span>Reflection</span>
+          </div>
+          <div id="summary-content"></div>
+        </div>
+      </main>
+    </div>
+
+    <script src="/static/js/emotions.js"></script>
+    <script src="/static/js/ui.js"></script>
+    <script src="/static/js/sse.js"></script>
+    <script src="/static/js/app.js"></script>
+  </body>
+</html>

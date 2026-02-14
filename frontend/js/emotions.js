@@ -1,0 +1,80 @@
+const EMOTIONS = {
+  anger: {
+    name: "Anger",
+    color: "#E53935",
+    bgColor: "#FFEBEE",
+    icon: "\u{1F525}",
+  },
+  happiness: {
+    name: "Happiness",
+    color: "#43A047",
+    bgColor: "#E8F5E9",
+    icon: "\u{2600}\u{FE0F}",
+  },
+  sadness: {
+    name: "Sadness",
+    color: "#1E88E5",
+    bgColor: "#E3F2FD",
+    icon: "\u{1F327}\u{FE0F}",
+  },
+  anxiety: {
+    name: "Anxiety",
+    color: "#F4511E",
+    bgColor: "#FBE9E7",
+    icon: "\u{26A1}",
+  },
+  embarrassment: {
+    name: "Embarrassment",
+    color: "#E91E63",
+    bgColor: "#FCE4EC",
+    icon: "\u{1F648}",
+  },
+  gratitude: {
+    name: "Gratitude",
+    color: "#66BB6A",
+    bgColor: "#E8F5E9",
+    icon: "\u{1F49A}",
+  },
+  nostalgia: {
+    name: "Nostalgia",
+    color: "#AB47BC",
+    bgColor: "#F3E5F5",
+    icon: "\u{1F570}\u{FE0F}",
+  },
+  optimism: {
+    name: "Optimism",
+    color: "#FDD835",
+    bgColor: "#FFFDE7",
+    icon: "\u{1F305}",
+  },
+  pessimism: {
+    name: "Pessimism",
+    color: "#546E7A",
+    bgColor: "#ECEFF1",
+    icon: "\u{2601}\u{FE0F}",
+  },
+  curiosity: {
+    name: "Curiosity",
+    color: "#FF9800",
+    bgColor: "#FFF3E0",
+    icon: "\u{1F50D}",
+  },
+  jealousy: {
+    name: "Jealousy",
+    color: "#7CB342",
+    bgColor: "#F1F8E9",
+    icon: "\u{1F440}",
+  },
+  pride: {
+    name: "Pride",
+    color: "#FFB300",
+    bgColor: "#FFF8E1",
+    icon: "\u{1F3C6}",
+  },
+  guilt: {
+    name: "Guilt",
+    color: "#78909C",
+    bgColor: "#ECEFF1",
+    icon: "\u{1F614}",
+  },
+};

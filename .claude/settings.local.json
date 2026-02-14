@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(gtimeout:*)",
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "Bash(/opt/anaconda3/envs/emo-agent/bin/python:*)"
+    ]
+  }
+}
